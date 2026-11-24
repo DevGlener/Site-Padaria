@@ -1,69 +1,60 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+'use client'
+
+import Image from 'next/image'
+
+import { ButtonsHeroo, Hero, InfoTexts, Stars } from './style'
+import { ArrowRight, Croissant, Star } from 'lucide-react'
+import Button from '@/components/Button'
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
+    <div className="container">
+      <Hero>
+        <InfoTexts>
+          <h6> PANIFICAÇÃO ARTESANAL DA MANTIQUEIRA • FERME NTAÇÃO NATURAL 48H</h6>
           <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
+            O verdadeiro sabor do pão <br />
+            feito sem pressa no alto da <br />
+            serra
           </h1>
           <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+            Farinhas puras moídas em pedra, água cristalina da montanha e <br />
+            levain ancestral cultivado há mais de 10 anos. Fornadas diárias <br />
+            quentinhas a 1.628m de altitude em Campos do Jordão.
           </p>
+          <ButtonsHeroo>
+            <Button type="highlight-button">Ver Cardapio & Produtos</Button>
+            <Button type="normal-button">
+              Fazer Encomenda Online <ArrowRight width={12} height={12} />
+            </Button>
+          </ButtonsHeroo>
+          <Stars>
+            <div>
+              <Star width={16} hanging={16} fill="#53433d" color="#53433d" />
+              <Star width={16} hanging={16} fill="#53433d" color="#53433d" />
+              <Star width={16} hanging={16} fill="#53433d" color="#53433d" />
+              <Star width={16} hanging={16} fill="#53433d" color="#53433d" />
+              <Star width={16} hanging={16} fill="#53433d" color="#53433d" />
+            </div>
+            <p>
+              <span>4.9/5</span>.0 por mais de 1.400 clientes e viajantes da serra
+            </p>
+          </Stars>
+        </InfoTexts>
+
+        <div>
+          <Image src="/Bancada.png" alt="Foto da Bancada" width={466} height={372} />
+          <div>
+            <Croissant />
+            <p>
+              FORNADAS DIARIAS
+              <br />
+              07:30 & 15:30
+            </p>
+            <p>Quentinho</p>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </Hero>
     </div>
-  );
+  )
 }
