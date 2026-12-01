@@ -1,36 +1,30 @@
 import styled from 'styled-components'
 
-export const Nav = styled.nav`
-  background-color: var(--background);
-  display: flex;
-  justify-content: space-between;
-  padding: 26px 64px;
-  align-items: center;
-  border-bottom: 1px solid var(--color-border);
-
-  ul {
+export const Container = styled.header`
+  a.active,
+  a[aria-current='page'] {
+    color: var(--accent-color-primary);
+    font-weight: bold;
+    font-size: 16px;
+    /* border-bottom: 2px solid var(--accent-color-primary); */
+  }
+  .container {
+    margin: 24px auto;
+    padding: 0 48px;
     display: flex;
-    gap: 24px;
+    justify-content: space-between;
     align-items: center;
   }
 
-  a {
-    font-family: var(--font-secondary);
-    color: var(--color-text-highlight);
-    font-weight: 600;
-    line-height: 20px;
-    font-size: 14px;
+  ul {
+    display: flex;
+    gap: 32px;
   }
-`
-export const Button = styled.button`
-  background-color: var(--color-highlight);
-  color: var(--color-text-white);
-  padding: 8px 24px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font-family: var(--font-secondary);
-  font-weight: 600;
-  line-height: 20px;
-  font-size: 14px;
+  a {
+    color: var(--color-links);
+    font-family: var(--font-secondary);
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+  }
 `

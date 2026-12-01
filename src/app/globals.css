@@ -1,14 +1,15 @@
 :root {
-  --font-primary: var(--font-play);
-  --font-secondary: var(--font-plus);
-
-  --background: #fff8f2;
-  --color-highlight: #8b4e32;
-  --color-button-normal: #f7edde;
-  --color-text-highlight: #53433d;
-  --color-text-white: #fff;
-  --color-border: #f9f2eb;
-  --color-tag-highlight: #f1e7d9;
+  --font-primary: var(--font-play); /* fonte principal */
+  --font-secondary: var(--font-plus); /* fonte segundaria*/
+  --background-primary: #fff; /* cor de fundo princial*/
+  --background-secondary: #f6f3f2; /* cor de fundo */
+  --color-texts: #000000; /*cor dos textos*/
+  --color-texts-secondary: #43474c; /*segunda cor para textos */
+  --accent-color-primary: #735c00; /*cor destaque principal*/
+  --accent-color-secondary: #071d30; /*cor de destaque*/
+  --accent-color-third: #ffe088; /*terceira cor de destaque*/
+  --color-links: #43474c; /*cor dos links*/
+  --alternative-color: #74777d;
 }
 
 * {
@@ -26,4 +27,17 @@ body {
 .container {
   width: 1280px;
   margin: 0 auto;
+}
+
+.sub-tag-person {
+  color: var(--accent-color-primary);
+  font-family: var(--font-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  margin: 0 0 24px 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: 2.4px;
 }

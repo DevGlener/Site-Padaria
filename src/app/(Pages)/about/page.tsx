@@ -1,9 +1,13 @@
-'use client'
+import Foundations from './(sections)/Foundations'
+import Hero from './(sections)/Hero'
+import { Section } from './(sections)/Section'
 
 export default function About() {
   return (
-    <div>
-      <h2>Bem vindo a pagina de Sobre a Loja !</h2>
-    </div>
+    <main>
+      <Hero />
+      <Section />
+      <Foundations />
+    </main>
   )
 }

@@ -1,30 +1,31 @@
 import { ReactNode } from 'react'
-import { StyledButton } from './style'
+import { ButtonLink, StyledButton } from './style'
 
 type ButtonProps = {
-  children: ReactNode
+  children?: ReactNode
   className?: string
-  type: 'highlight-button' | 'normal-button'
+  type?: 'button-primary' | 'button-secondary' | 'button-Link'
 }
 
 const Button = ({ children, className, type }: ButtonProps) => {
-  if (type === 'highlight-button') {
+  if (type === 'button-primary') {
     return (
-      <StyledButton variant="primary" className={className}>
+      <StyledButton $variant="primary" className={className}>
         {children}
       </StyledButton>
     )
   }
 
-  if (type === 'normal-button') {
+  if (type === 'button-secondary') {
     return (
-      <StyledButton variant="secondary" className={className}>
+      <StyledButton $variant="secondary" className={className}>
         {children}
       </StyledButton>
     )
   }
-
-  return <button className={className}>{children}</button>
+  if (type === 'button-Link') {
+    return <ButtonLink className={className}>{children}</ButtonLink>
+  }
 }
 
 export default Button
