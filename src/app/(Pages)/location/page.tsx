@@ -1,11 +1,15 @@
 import Hero from './(sections)/Hero'
-import Section from './(sections)/Section'
+import CardsInfo from './(sections)/Cards-info'
+import Correspondence from './(sections)/Correspondence'
+import Located from './(sections)/Located'
 
 export default function Location() {
   return (
     <main>
       <Hero />
-      <Section />
+      <CardsInfo />
+      <Correspondence />
+      <Located />
     </main>
   )
 }

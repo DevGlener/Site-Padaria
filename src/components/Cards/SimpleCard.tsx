@@ -44,7 +44,6 @@ export const SimpleCard = styled.div`
   p {
     font-family: var(--font-secondary);
     color: var(--color-highlight);
-
     font-size: 14px;
   }
 `

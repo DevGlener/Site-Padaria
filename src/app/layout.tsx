@@ -25,7 +25,12 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
-    <html lang="pt" className={`${Play.variable} ${Plus.variable}`} suppressHydrationWarning>
+    <html
+      lang="pt-BR"
+      translate="no"
+      className={`${Play.variable} ${Plus.variable}`}
+      suppressHydrationWarning
+    >
       <body suppressHydrationWarning>
         <StyledComponentsRegistry>
           <Header />
