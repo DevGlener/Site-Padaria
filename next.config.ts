@@ -1,8 +1,6 @@
 import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  /* config options here */
-
   compiler: {
     styledComponents: true
   },
@@ -10,6 +8,18 @@ const nextConfig: NextConfig = {
     resolveAlias: {
       '@mui/styled-engine': '@mui/styled-engine-sc'
     }
+  },
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'unsplash.com'
+      },
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com'
+      }
+    ]
   }
 }
 

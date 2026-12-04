@@ -8,7 +8,7 @@ export default function Hero() {
         <Texts>
           <h6 className="sub-tag-person">DESDE 1994 • TRADIÇÃO GAÚCHA</h6>
           <h1>
-            Uma história feita de{' '}
+            Uma história feita de
             <span>
               tradição e <br /> sabor.
             </span>
@@ -32,6 +32,10 @@ export default function Hero() {
 }
 export const Container = styled.section`
   background-color: var(--background-secondary);
+
+  img {
+    border-radius: 12px;
+  }
 
   .container {
     padding: 96px 48px;

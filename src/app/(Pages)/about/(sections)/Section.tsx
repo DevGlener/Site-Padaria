@@ -52,7 +52,7 @@ export function Section() {
             </li>
             <li>
               <p>
-                30 Anos%
+                30 Anos
                 <br />
                 <span> Levain Preservado</span>
               </p>
