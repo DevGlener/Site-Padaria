@@ -34,7 +34,7 @@ O projeto apresenta a padaria e permite que o cliente:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,styledcomponents,mui,nodejs,npm,eslint,prettier,vercel,git,vscode&perline=12" alt="Ícones das tecnologias utilizadas" />
+
 
 </div>
 
@@ -191,7 +191,7 @@ Distribuído sob a licença **MIT**. Veja o arquivo [LICENSE](./LICENSE) para ma
 
 <div align="center">
 
-Feito com 🥖 e ☕ por **[DevGlener](https://github.com/DevGlener)**
+Feito por **[DevGlener](https://github.com/DevGlener)**
 
 [![GitHub](https://img.shields.io/badge/GitHub-DevGlener-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DevGlener)
 
